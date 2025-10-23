@@ -1,0 +1,31 @@
+# === Node / VSCode / Docker ===
+node_modules/
+.vscode/
+.env
+.env.example
+docker-data/
+data/
+logs/
+tmp/
+*.log
+
+# === Fichiers de configuration temporaires ===
+*.bak
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# === MongoDB / Import ===
+*.bson
+*.json
+*.csv
+listings.csv
+
+# === Docker volumes ===
+/data/db
+/data/configdb
+
+# === Fichiers générés ou spécifiques au TP ===
+commandes.txt
